@@ -56,6 +56,7 @@
 - [Sora](https://openai.com/sora) — OpenAI 文本生成视频。60 秒照片级写实短片，具有涌现式 3D 理解能力。
 - [Hailuo (MiniMax)](https://hailuoai.video) — 文本生成视频，运动连贯性强。
 - [LTX Studio](https://ltx.studio) — AI 原生视频编辑：剧本 → 故事板 → 剪辑。
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — 开源视频编辑器，让编程 Agent 通过命令行或 MCP 剪辑已有素材、添加字幕，并输出经过检查的 MP4。
 - [Wonder Studio](https://wonderdynamics.com) — 自动替换演员为 CG 角色。光影与运动迁移。
 - [Descript](https://descript.com) — 基于文本转录的 AI 视频编辑。删语气词就像删文字一样简单。
 - [Topaz Video AI](https://topazlabs.com) — 画质提升：超分辨率、去隔行、降噪、帧插值。
