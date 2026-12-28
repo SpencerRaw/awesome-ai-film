@@ -57,6 +57,7 @@ This repo tracks that metamorphosis for film.
 - [Sora](https://openai.com/sora) — OpenAI's text-to-video. Photorealistic 60s clips with emergent 3D understanding.
 - [Hailuo (MiniMax)](https://hailuoai.video) — Text-to-video with strong motion consistency.
 - [LTX Studio](https://ltx.studio) — AI-native video editing: script → storyboard → edit.
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — Open-source video editor that lets a coding agent cut supplied footage, add captions, and render a checked MP4 through a shell or MCP.
 - [Wonder Studio](https://wonderdynamics.com) — Auto-replace actors with CG characters. Lighting/motion transfer.
 - [Descript](https://descript.com) — AI video editing via transcript. Remove filler words as easily as deleting text.
 - [Topaz Video AI](https://topazlabs.com) — Upscale, deinterlace, denoise, frame-interpolate footage.
